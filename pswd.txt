@@ -1,0 +1,38 @@
+ONLINE AUTOMATED STUDENT CLEARANCE SYSTEM (OASCS)
+Default Credentials & Profiles
+
+========================================================================
+1. ADMINISTRATOR PORTAL
+========================================================================
+URL: http://localhost:8000/auth/login.php
+Email: admin@oascs.edu.ng
+Password: AdminPass123!
+
+========================================================================
+2. DEPARTMENTAL OFFICERS (Password for all: OfficerPass123!)
+========================================================================
+URL: http://localhost:8000/auth/login.php (Use "Staff Login" tab)
+
+Department         | Email                         | Password
+-------------------|-------------------------------|-----------------
+Academic Affairs   | academic@oascs.edu.ng         | OfficerPass123!
+Bursary            | bursary@oascs.edu.ng          | OfficerPass123!
+Student Affairs    | student_affairs@oascs.edu.ng  | OfficerPass123!
+College            | college@oascs.edu.ng          | OfficerPass123!
+ICT                | ict@oascs.edu.ng              | OfficerPass123!
+Counselling        | counselling@oascs.edu.ng      | OfficerPass123!
+Library            | library@oascs.edu.ng          | OfficerPass123!
+Medical            | medical@oascs.edu.ng          | OfficerPass123!
+
+* Note: Original Bursary officer (officer@oascs.edu.ng / OfficerPass123!) is also active.
+
+========================================================================
+3. STUDENT PROFILES (Password for all: 12345)
+========================================================================
+URL: http://localhost:8000/auth/login.php (Use "Student Login" tab)
+
+Matric Number | Description / Status
+--------------|---------------------------------------------------------
+22/10001      | Default sample student
+22/99999      | Test Approved Student (Fully approved by all 8 offices,
+              | use this to immediately view and test the certificate)

@@ -1,0 +1,9 @@
+.system_generated/
+tasks/
+certificates/
+*.log
+.DS_Store
+thumbs.db
+.git/
+.idea/
+.vscode/

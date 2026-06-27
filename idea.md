@@ -1,0 +1,1 @@
+the ui is clean but for the user i am testing on its all approved? and also if i click on a department it should open up a page or modal here if here i can upload and manage my documents for that clearance (e.g bursary) also if my clearance was denied i can see why (the staff message will show)
